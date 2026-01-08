@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Infosys-Frontend-Priyanka-1/static/css/main.0970126c.css",
-    "main.js": "/Infosys-Frontend-Priyanka-1/static/js/main.202c3998.js",
-    "static/js/453.fd2f0c4a.chunk.js": "/Infosys-Frontend-Priyanka-1/static/js/453.fd2f0c4a.chunk.js",
-    "index.html": "/Infosys-Frontend-Priyanka-1/index.html",
-    "main.0970126c.css.map": "/Infosys-Frontend-Priyanka-1/static/css/main.0970126c.css.map",
-    "main.202c3998.js.map": "/Infosys-Frontend-Priyanka-1/static/js/main.202c3998.js.map",
-    "453.fd2f0c4a.chunk.js.map": "/Infosys-Frontend-Priyanka-1/static/js/453.fd2f0c4a.chunk.js.map"
+    "main.css": "/Infosys-Frontend-Priyanka/static/css/main.0970126c.css",
+    "main.js": "/Infosys-Frontend-Priyanka/static/js/main.d0665163.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/Infosys-Frontend-Priyanka/static/js/453.fd2f0c4a.chunk.js",
+    "index.html": "/Infosys-Frontend-Priyanka/index.html",
+    "main.0970126c.css.map": "/Infosys-Frontend-Priyanka/static/css/main.0970126c.css.map",
+    "main.d0665163.js.map": "/Infosys-Frontend-Priyanka/static/js/main.d0665163.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/Infosys-Frontend-Priyanka/static/js/453.fd2f0c4a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0970126c.css",
-    "static/js/main.202c3998.js"
+    "static/js/main.d0665163.js"
   ]
 }
